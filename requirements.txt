@@ -1,0 +1,7 @@
+streamlit>=1.50
+numpy
+opencv-python-headless
+scikit-image
+Pillow
+matplotlib
+pytest
